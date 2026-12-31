@@ -89,3 +89,16 @@ python3 -m crossword_engine evaluate \
 ```
 
 The evaluator loads the initial and final policies from the same training run and holds them fixed. Both creators rank the same candidate pool for each day. The output contains `comparison.json` with solve counts and target-band metrics across both policies, plus `final-1.json` through `final-3.json` from the trained creator.
+
+## Check final puzzle files
+
+This repository includes a local reconstruction of the PDF rules. Run it from the project root with Python 3.11+.
+
+```sh
+python3 check_puzzle.py out/held-out/final-1.json
+python3 check_puzzle.py --submission-date 2026-12-31 out/held-out/final-*.json
+```
+
+The standalone check derives numbered entries and crossings from the grid, checks the source fields, and recomputes scores and consecutive misses. Blank guesses count as misses. Reaching the limit on the last entry still counts as giving up. The checker enforces this engine's convention of one attempt per entry and distinct answers. A score outside five or six is a difficulty result, so it can still pass.
+
+Use the actual local submission date for the three-file check. Add `--news-dir out/holdout-inputs` if you have the saved dated corpora. This additional check regenerates candidate clues and replays the fixed personas. The saved article text stays local. The assignment organizer's own checker is the final authority on file compatibility.
