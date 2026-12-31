@@ -1,0 +1,88 @@
+{
+  "news_date": "2026-12-30",
+  "articles": [
+    {
+      "title": "First trailer drops for Moon Over Alder",
+      "url": "https://example.com/entertainment/moon-over-alder",
+      "published_date": "2026-12-30",
+      "topic": "entertainment",
+      "body": "The first trailer for Moon Over Alder dropped this morning. The preview of the upcoming film lasts ninety seconds.",
+      "terms": [
+        {"answer": "TRAILER", "clue": "Upcoming film preview released for Moon Over Alder", "evidence": "headline"},
+        {"answer": "TRAILER", "clue": "Ninety-second preview that dropped this morning for Moon Over Alder", "evidence": "body"}
+      ]
+    },
+    {
+      "title": "Northbridge wins opening cricket match",
+      "url": "https://example.com/sports/northbridge-cricket",
+      "published_date": "2026-12-30",
+      "topic": "sports",
+      "body": "Northbridge won the opening cricket match after captain Imran Shah took the final wicket with two balls to spare.",
+      "terms": [
+        {"answer": "WICKET", "clue": "Final dismissal Imran Shah took to seal the cricket match", "evidence": "body"}
+      ]
+    },
+    {
+      "title": "River Maps releases surprise album",
+      "url": "https://example.com/entertainment/river-maps",
+      "published_date": "2026-12-30",
+      "topic": "entertainment",
+      "body": "River Maps released a surprise album of ten new tracks recorded during the band's winter tour.",
+      "terms": [
+        {"answer": "ALBUM", "clue": "Surprise collection of new tracks released by River Maps", "evidence": "headline"},
+        {"answer": "ALBUM", "clue": "Ten-track release recorded during the winter tour", "evidence": "body"}
+      ]
+    },
+    {
+      "title": "Council approves library budget",
+      "url": "https://example.com/politics/library-funding",
+      "published_date": "2026-12-30",
+      "topic": "current_affairs",
+      "body": "The city council approved the library budget, a spending plan that keeps two branches open on Sundays.",
+      "terms": [
+        {"answer": "BUDGET", "clue": "Library spending plan approved by the city council", "evidence": "headline"},
+        {"answer": "BUDGET", "clue": "Spending plan that keeps two library branches open on Sundays", "evidence": "body"}
+      ]
+    },
+    {
+      "title": "Chen wins medal at winter championships",
+      "url": "https://example.com/sports/chen-championships",
+      "published_date": "2026-12-30",
+      "topic": "sports",
+      "body": "Skater Nora Chen won a silver medal at the winter championships after landing all her planned jumps.",
+      "terms": [
+        {"answer": "MEDAL", "clue": "Award Chen won at the winter championships", "evidence": "headline"}
+      ]
+    },
+    {
+      "title": "Lantern House names its stage lead",
+      "url": "https://example.com/entertainment/lantern-house",
+      "published_date": "2026-12-30",
+      "topic": "entertainment",
+      "body": "Lantern House announced that actor Dani Reyes will play the title role in its spring stage production.",
+      "terms": [
+        {"answer": "ACTOR", "clue": "Dani Reyes's profession, given in the Lantern House casting announcement", "evidence": "body"}
+      ]
+    },
+    {
+      "title": "Coastal software firms announce deal",
+      "url": "https://example.com/business/software-deal",
+      "published_date": "2026-12-30",
+      "topic": "current_affairs",
+      "body": "Coastal software firms Larch and Seabright agreed on a merger, combining their teams under one owner in February.",
+      "terms": [
+        {"answer": "MERGER", "clue": "Deal combining Larch and Seabright under one owner", "evidence": "body"}
+      ]
+    },
+    {
+      "title": "Singer headlines festival's closing night",
+      "url": "https://example.com/entertainment/festival",
+      "published_date": "2026-12-30",
+      "topic": "entertainment",
+      "body": "Singer Mara Vale will headline the Harbor Festival's closing night with an acoustic set.",
+      "terms": [
+        {"answer": "SINGER", "clue": "Type of performer booked to headline the festival's closing night", "evidence": "headline"}
+      ]
+    }
+  ]
+}

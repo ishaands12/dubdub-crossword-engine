@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "rounds": [
+    {
+      "schema_version": 1,
+      "round": 1,
+      "puzzle_id": "round-1",
+      "news_date": "2025-01-20",
+      "personas": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 6,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 7,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 6,
+          "attempted": 8,
+          "gave_up": false
+        }
+      ],
+      "policy_changes": [
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "none",
+          "before": {
+            "solved": 0,
+            "missed": 0,
+            "predicted_solve_rate": 0.7399999999999999
+          },
+          "after": {
+            "solved": 1,
+            "missed": 0,
+            "predicted_solve_rate": 0.777142857142857
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 0,
+            "missed": 0,
+            "predicted_solve_rate": 0.84
+          },
+          "after": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.8933333333333332
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 0,
+            "missed": 0,
+            "predicted_solve_rate": 0.6999999999999998
+          },
+          "after": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.7999999999999999
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 0,
+            "missed": 0,
+            "predicted_solve_rate": 0.8000000000000002
+          },
+          "after": {
+            "solved": 8,
+            "missed": 0,
+            "predicted_solve_rate": 0.9142857142857144
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "full",
+          "crossing": "none",
+          "before": {
+            "solved": 0,
+            "missed": 0,
+            "predicted_solve_rate": 0.75
+          },
+          "after": {
+            "solved": 2,
+            "missed": 0,
+            "predicted_solve_rate": 0.8125
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 0,
+            "missed": 0,
+            "predicted_solve_rate": 0.85
+          },
+          "after": {
+            "solved": 1,
+            "missed": 0,
+            "predicted_solve_rate": 0.8714285714285713
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 0,
+            "missed": 0,
+            "predicted_solve_rate": 0.25
+          },
+          "after": {
+            "solved": 0,
+            "missed": 2,
+            "predicted_solve_rate": 0.1875
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 0,
+            "missed": 0,
+            "predicted_solve_rate": 0.3499999999999999
+          },
+          "after": {
+            "solved": 1,
+            "missed": 3,
+            "predicted_solve_rate": 0.30999999999999994
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "round": 2,
+      "puzzle_id": "round-2",
+      "news_date": "2025-01-21",
+      "personas": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 6,
+          "attempted": 8,
+          "gave_up": false
+        }
+      ],
+      "policy_changes": [
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "none",
+          "before": {
+            "solved": 1,
+            "missed": 0,
+            "predicted_solve_rate": 0.777142857142857
+          },
+          "after": {
+            "solved": 2,
+            "missed": 0,
+            "predicted_solve_rate": 0.8049999999999999
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.8933333333333332
+          },
+          "after": {
+            "solved": 5,
+            "missed": 0,
+            "predicted_solve_rate": 0.9127272727272726
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.7999999999999999
+          },
+          "after": {
+            "solved": 4,
+            "missed": 0,
+            "predicted_solve_rate": 0.82
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 8,
+            "missed": 0,
+            "predicted_solve_rate": 0.9142857142857144
+          },
+          "after": {
+            "solved": 16,
+            "missed": 0,
+            "predicted_solve_rate": 0.9454545454545454
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "full",
+          "crossing": "none",
+          "before": {
+            "solved": 2,
+            "missed": 0,
+            "predicted_solve_rate": 0.8125
+          },
+          "after": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.8333333333333334
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 1,
+            "missed": 0,
+            "predicted_solve_rate": 0.8714285714285713
+          },
+          "after": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.8999999999999999
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 0,
+            "missed": 2,
+            "predicted_solve_rate": 0.1875
+          },
+          "after": {
+            "solved": 0,
+            "missed": 4,
+            "predicted_solve_rate": 0.15
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 1,
+            "missed": 3,
+            "predicted_solve_rate": 0.30999999999999994
+          },
+          "after": {
+            "solved": 2,
+            "missed": 9,
+            "predicted_solve_rate": 0.24117647058823527
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "round": 3,
+      "puzzle_id": "round-3",
+      "news_date": "2025-01-22",
+      "personas": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        }
+      ],
+      "policy_changes": [
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "none",
+          "before": {
+            "solved": 2,
+            "missed": 0,
+            "predicted_solve_rate": 0.8049999999999999
+          },
+          "after": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.8266666666666667
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 5,
+            "missed": 0,
+            "predicted_solve_rate": 0.9127272727272726
+          },
+          "after": {
+            "solved": 8,
+            "missed": 0,
+            "predicted_solve_rate": 0.9314285714285714
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 4,
+            "missed": 0,
+            "predicted_solve_rate": 0.82
+          },
+          "after": {
+            "solved": 6,
+            "missed": 0,
+            "predicted_solve_rate": 0.85
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 16,
+            "missed": 0,
+            "predicted_solve_rate": 0.9454545454545454
+          },
+          "after": {
+            "solved": 22,
+            "missed": 0,
+            "predicted_solve_rate": 0.9571428571428572
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.8999999999999999
+          },
+          "after": {
+            "solved": 6,
+            "missed": 0,
+            "predicted_solve_rate": 0.9249999999999999
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 0,
+            "missed": 4,
+            "predicted_solve_rate": 0.15
+          },
+          "after": {
+            "solved": 0,
+            "missed": 7,
+            "predicted_solve_rate": 0.11538461538461539
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 2,
+            "missed": 9,
+            "predicted_solve_rate": 0.24117647058823527
+          },
+          "after": {
+            "solved": 2,
+            "missed": 15,
+            "predicted_solve_rate": 0.1782608695652174
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "round": 4,
+      "puzzle_id": "round-4",
+      "news_date": "2025-01-23",
+      "personas": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 6,
+          "attempted": 8,
+          "gave_up": false
+        }
+      ],
+      "policy_changes": [
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 8,
+            "missed": 0,
+            "predicted_solve_rate": 0.9314285714285714
+          },
+          "after": {
+            "solved": 11,
+            "missed": 0,
+            "predicted_solve_rate": 0.9435294117647058
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 6,
+            "missed": 0,
+            "predicted_solve_rate": 0.85
+          },
+          "after": {
+            "solved": 9,
+            "missed": 0,
+            "predicted_solve_rate": 0.88
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 22,
+            "missed": 0,
+            "predicted_solve_rate": 0.9571428571428572
+          },
+          "after": {
+            "solved": 28,
+            "missed": 0,
+            "predicted_solve_rate": 0.9647058823529411
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 6,
+            "missed": 0,
+            "predicted_solve_rate": 0.9249999999999999
+          },
+          "after": {
+            "solved": 10,
+            "missed": 0,
+            "predicted_solve_rate": 0.94375
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 2,
+            "missed": 15,
+            "predicted_solve_rate": 0.1782608695652174
+          },
+          "after": {
+            "solved": 2,
+            "missed": 23,
+            "predicted_solve_rate": 0.132258064516129
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "round": 5,
+      "puzzle_id": "round-5",
+      "news_date": "2025-01-24",
+      "personas": [
+        {
+          "persona": "sports_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "entertainment_fan",
+          "words_solved": 5,
+          "attempted": 8,
+          "gave_up": false
+        },
+        {
+          "persona": "current_affairs_fan",
+          "words_solved": 6,
+          "attempted": 8,
+          "gave_up": false
+        }
+      ],
+      "policy_changes": [
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "none",
+          "before": {
+            "solved": 3,
+            "missed": 0,
+            "predicted_solve_rate": 0.8266666666666667
+          },
+          "after": {
+            "solved": 5,
+            "missed": 0,
+            "predicted_solve_rate": 0.8581818181818182
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 11,
+            "missed": 0,
+            "predicted_solve_rate": 0.9435294117647058
+          },
+          "after": {
+            "solved": 14,
+            "missed": 0,
+            "predicted_solve_rate": 0.952
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 9,
+            "missed": 0,
+            "predicted_solve_rate": 0.88
+          },
+          "after": {
+            "solved": 12,
+            "missed": 0,
+            "predicted_solve_rate": 0.8999999999999999
+          }
+        },
+        {
+          "evidence": "headline",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 28,
+            "missed": 0,
+            "predicted_solve_rate": 0.9647058823529411
+          },
+          "after": {
+            "solved": 35,
+            "missed": 0,
+            "predicted_solve_rate": 0.9707317073170731
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "full",
+          "crossing": "some",
+          "before": {
+            "solved": 10,
+            "missed": 0,
+            "predicted_solve_rate": 0.94375
+          },
+          "after": {
+            "solved": 11,
+            "missed": 0,
+            "predicted_solve_rate": 0.9470588235294118
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "none",
+          "before": {
+            "solved": 0,
+            "missed": 7,
+            "predicted_solve_rate": 0.11538461538461539
+          },
+          "after": {
+            "solved": 0,
+            "missed": 11,
+            "predicted_solve_rate": 0.08823529411764706
+          }
+        },
+        {
+          "evidence": "body",
+          "access": "headline",
+          "crossing": "some",
+          "before": {
+            "solved": 2,
+            "missed": 23,
+            "predicted_solve_rate": 0.132258064516129
+          },
+          "after": {
+            "solved": 2,
+            "missed": 27,
+            "predicted_solve_rate": 0.11714285714285713
+          }
+        }
+      ]
+    }
+  ]
+}

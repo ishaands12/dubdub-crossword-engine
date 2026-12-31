@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "buckets": {
+    "headline/full/none": {
+      "solved": 5,
+      "missed": 0
+    },
+    "headline/full/some": {
+      "solved": 14,
+      "missed": 0
+    },
+    "headline/headline/none": {
+      "solved": 12,
+      "missed": 0
+    },
+    "headline/headline/some": {
+      "solved": 35,
+      "missed": 0
+    },
+    "body/full/none": {
+      "solved": 3,
+      "missed": 0
+    },
+    "body/full/some": {
+      "solved": 11,
+      "missed": 0
+    },
+    "body/headline/none": {
+      "solved": 0,
+      "missed": 11
+    },
+    "body/headline/some": {
+      "solved": 2,
+      "missed": 27
+    }
+  }
+}
