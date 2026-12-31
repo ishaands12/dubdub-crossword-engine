@@ -1,6 +1,15 @@
-# Dubdub crossword engine
+# Drizzy | A news crossword engine
 
-Python 3.11+ engine that creates a 9×9 news crossword, plays it as three fixed personas, and updates the creator's policy from the attempts. It uses the standard library.
+I built the crossword harness for this assignment to answer a practical question. Can a creator learn which clues are too hard while three players keep exactly the same rules? The harness runs the game, checks guesses against a private answer key, and logs the evidence behind each difficulty update.
+
+## How a round works
+
+1. **Build the puzzle.** The creator masks terms in a day's news, checks each answer against its source, and searches for eight connected entries on a 9×9 grid. It ranks layouts by predicted solves for each persona, aiming for five or six out of eight.
+2. **Control what each player sees.** Each persona starts with an empty board. The guesser sees one clue, a pattern such as `?A??E`, every headline, and full articles for its own topics. The runner keeps the answer key and the clue's source mapping private.
+3. **Check each guess.** The runner chooses the remaining entry with the most known letters. The guesser looks for a word that fits those letters and occurs near the clue's keywords. A correct guess reveals crossings and resets the miss streak. Wrong and blank guesses count toward the consecutive miss limit of three for sports, four for entertainment, and six for current affairs.
+4. **Learn from attempts.** Each event records the pattern before the guess, article access, where the clue came from, the guess, and its outcome. The creator groups attempts by headline or body evidence, full or headline-only access, and zero or some visible crossings. It updates the estimated solve rates for those eight combinations. Skipped entries contribute no observations. Only the creator carries this learning to the next day.
+
+The [runner](crossword_engine/round_runner.py) coordinates play, the [player](crossword_engine/player.py) defines the restricted view and scoring rules, and the [policy](crossword_engine/policy.py) turns attempts into solve estimates. The player uses word overlap and can struggle with paraphrases or clues requiring background knowledge.
 
 ## Set up
 
@@ -80,7 +89,3 @@ python3 -m crossword_engine evaluate \
 ```
 
 The evaluator loads the initial and final policies from the same training run and holds them fixed. Both creators rank the same candidate pool for each day. The output contains `comparison.json` with solve counts and target-band metrics across both policies, plus `final-1.json` through `final-3.json` from the trained creator.
-
-The design follows Drizzy's public game state, runner-owned scoring, and ordered play events. The fixed lexical player sees a clue, visible crossings, and persona-filtered news. The runner owns the answer key and enforces each miss limit. The player is reproducible and can struggle with paraphrases. The automatic clues currently use masked news text.
-
-The policy pools actual attempts by evidence location, article access, and visible crossings. Blank and incorrect guesses count as misses. Entries left unattempted are tracked separately. After each round, the trainer feeds the saved policy into the next creator while the player stays fixed. Use a separate held-out comparison to measure improvement.
